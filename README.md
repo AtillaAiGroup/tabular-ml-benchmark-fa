@@ -9,6 +9,14 @@ leakage guards — the evaluation layer that makes results survive peer review.*
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![AtillAI](https://img.shields.io/badge/by-AtillAI-orange)](https://atillai.ir)
 
+![Nested-CV results: out-of-fold AUC with bootstrap 95% CIs, reliability diagram, ECE/Brier and paired inference](docs/assets/results.svg)
+
+![Architecture: inner tuning loop nested inside the outer evaluation loop, feeding calibration, paired inference and the markdown report](docs/assets/architecture.svg)
+
+*Figures are generated from live measurements, not illustrations — regenerate with
+`PYTHONPATH=src python3 scripts/plot_results.py` (breast-cancer benchmark of
+`examples/quickstart.py`; 1,000 stratified bootstrap resamples).*
+
 Most tabular-ML papers and internal reports share the same fatal flaws:
 hyperparameters tuned on the reporting folds, a single AUC with no
 confidence interval, no calibration, and a leaked feature nobody checked
