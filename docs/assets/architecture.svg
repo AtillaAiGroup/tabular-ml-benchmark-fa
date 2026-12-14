@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img">
+<rect width="1200" height="520" fill="#101418"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#A6E22E"/></marker></defs>
+<text x="52" y="58" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#EDF2F7">Nested CV — tuning inside, honesty outside</text>
+<rect x="52" y="96" width="560" height="330" rx="18" fill="#171E26" stroke="#22C3E6" stroke-width="2.5"/>
+<text x="80" y="134" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#22C3E6">OUTER LOOP · 5 folds — honest generalisation estimate</text>
+<rect x="96" y="168" width="472" height="150" rx="14" fill="#101418" stroke="#E85D9E" stroke-width="2.5"/>
+<text x="122" y="204" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#E85D9E">INNER LOOP · 3 folds — hyperparameter tuning</text>
+<text x="122" y="238" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#EDF2F7">GridSearchCV on outer-train only; preprocessing</text>
+<text x="122" y="264" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#EDF2F7">inside the Pipeline, refit per fold — no leakage.</text>
+<text x="122" y="294" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#93A5B8">best params recorded per outer fold</text>
+<rect x="96" y="342" width="472" height="58" rx="12" fill="#101418" stroke="#2A3542"/>
+<text x="332" y="378" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#EDF2F7">pooled out-of-fold predictions</text>
+<line x1="332" y1="318" x2="332" y2="336" stroke="#A6E22E" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="676" y="96" width="472" height="72" rx="14" fill="#171E26" stroke="#2A3542"/>
+<rect x="676" y="96" width="8" height="72" rx="4" fill="#A6E22E"/>
+<text x="708" y="128" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#EDF2F7">check_leakage()</text>
+<text x="708" y="152" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#93A5B8">target encoding · duplicates · ID-like columns</text>
+<rect x="676" y="182" width="472" height="72" rx="14" fill="#171E26" stroke="#2A3542"/>
+<rect x="676" y="182" width="8" height="72" rx="4" fill="#22C3E6"/>
+<text x="708" y="214" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#EDF2F7">Calibration</text>
+<text x="708" y="238" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#93A5B8">ECE · Brier · reliability bins on OOF scores</text>
+<rect x="676" y="268" width="472" height="72" rx="14" fill="#171E26" stroke="#2A3542"/>
+<rect x="676" y="268" width="8" height="72" rx="4" fill="#E85D9E"/>
+<text x="708" y="300" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#EDF2F7">Paired inference</text>
+<text x="708" y="324" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#93A5B8">bootstrap ΔAUC CI · exact McNemar</text>
+<rect x="676" y="354" width="472" height="72" rx="14" fill="#171E26" stroke="#2A3542"/>
+<rect x="676" y="354" width="8" height="72" rx="4" fill="#EDF2F7"/>
+<text x="708" y="386" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#EDF2F7">markdown_report()</text>
+<text x="708" y="410" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#93A5B8">appendix-ready table — numbers only from OOF</text>
+<path d="M612 371 L644 371 L644 218" fill="none" stroke="#A6E22E" stroke-width="2.5"/>
+<line x1="644" y1="218" x2="668" y2="218" stroke="#A6E22E" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="644" y1="304" x2="668" y2="304" stroke="#A6E22E" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="644" y1="390" x2="668" y2="390" stroke="#A6E22E" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="52" y="474" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#93A5B8">Nothing is ever scored on training data: every metric downstream of the outer loop consumes out-of-fold predictions only.</text></svg>

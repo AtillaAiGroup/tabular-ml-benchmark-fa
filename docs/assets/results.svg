@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img">
+<rect width="1200" height="700" fill="#101418"/>
+<text x="52" y="60" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="31" font-weight="700" fill="#EDF2F7">Tabular ML Benchmark — nested CV, honestly reported</text>
+<text x="52" y="90" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#93A5B8">breast-cancer (sklearn) · n = 569 · 30 features · malignant prevalence 0.373 · 5 outer / 3 inner folds · leakage warnings: 0</text>
+<rect x="36" y="120" width="628" height="330" rx="14" fill="#171E26"/>
+<text x="60" y="158" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#EDF2F7">Out-of-fold AUC · bootstrap 95% CI</text>
+<text x="60" y="182" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5B8">x-axis zoomed to [0.94, 1.00] · 1000 stratified resamples</text>
+<line x1="330" y1="196" x2="330" y2="392" stroke="#2A3542"/>
+<text x="330" y="416" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5B8">0.94</text>
+<line x1="427" y1="196" x2="427" y2="392" stroke="#2A3542"/>
+<text x="427" y="416" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5B8">0.96</text>
+<line x1="523" y1="196" x2="523" y2="392" stroke="#2A3542"/>
+<text x="523" y="416" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5B8">0.98</text>
+<line x1="620" y1="196" x2="620" y2="392" stroke="#2A3542"/>
+<text x="620" y="416" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5B8">1.00</text>
+<text x="60" y="244" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#EDF2F7">Logistic regression</text>
+<text x="60" y="268" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5B8">outer folds 0.994 ± 0.011</text>
+<line x1="492" y1="262" x2="611" y2="262" stroke="#22C3E6" stroke-width="4" stroke-linecap="round"/>
+<line x1="492" y1="251" x2="492" y2="273" stroke="#22C3E6" stroke-width="4" stroke-linecap="round"/>
+<line x1="611" y1="251" x2="611" y2="273" stroke="#22C3E6" stroke-width="4" stroke-linecap="round"/>
+<circle cx="558" cy="262" r="9" fill="#22C3E6" stroke="#101418" stroke-width="2.5"/>
+<circle cx="612" cy="292" r="4" fill="#22C3E6" fill-opacity="0.55"/>
+<circle cx="606" cy="292" r="4" fill="#22C3E6" fill-opacity="0.55"/>
+<circle cx="495" cy="292" r="4" fill="#22C3E6" fill-opacity="0.55"/>
+<circle cx="618" cy="292" r="4" fill="#22C3E6" fill-opacity="0.55"/>
+<circle cx="614" cy="292" r="4" fill="#22C3E6" fill-opacity="0.55"/>
+<text x="60" y="298" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#93A5B8">fold AUCs</text>
+<text x="620" y="244" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#22C3E6">0.987 [0.974, 0.998]</text>
+<text x="60" y="348" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#EDF2F7">Hist. gradient boosting</text>
+<text x="60" y="372" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5B8">outer folds 0.993 ± 0.007</text>
+<line x1="524" y1="366" x2="606" y2="366" stroke="#E85D9E" stroke-width="4" stroke-linecap="round"/>
+<line x1="524" y1="355" x2="524" y2="377" stroke="#E85D9E" stroke-width="4" stroke-linecap="round"/>
+<line x1="606" y1="355" x2="606" y2="377" stroke="#E85D9E" stroke-width="4" stroke-linecap="round"/>
+<circle cx="575" cy="366" r="9" fill="#E85D9E" stroke="#101418" stroke-width="2.5"/>
+<circle cx="618" cy="396" r="4" fill="#E85D9E" fill-opacity="0.55"/>
+<circle cx="590" cy="396" r="4" fill="#E85D9E" fill-opacity="0.55"/>
+<circle cx="538" cy="396" r="4" fill="#E85D9E" fill-opacity="0.55"/>
+<circle cx="606" cy="396" r="4" fill="#E85D9E" fill-opacity="0.55"/>
+<circle cx="567" cy="396" r="4" fill="#E85D9E" fill-opacity="0.55"/>
+<text x="60" y="402" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#93A5B8">fold AUCs</text>
+<text x="620" y="348" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#E85D9E">0.991 [0.980, 0.997]</text>
+<rect x="692" y="120" width="472" height="330" rx="14" fill="#171E26"/>
+<text x="716" y="158" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#EDF2F7">Reliability diagram (OOF)</text>
+<text x="716" y="182" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5B8">observed rate vs mean predicted · 10 equal-width bins</text>
+<line x1="760" y1="196" x2="760" y2="414" stroke="#2A3542"/>
+<line x1="760" y1="414" x2="1120" y2="414" stroke="#2A3542"/>
+<text x="760" y="436" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5B8">0.0</text>
+<text x="748" y="418" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5B8">0.0</text>
+<line x1="940" y1="196" x2="940" y2="414" stroke="#2A3542"/>
+<line x1="760" y1="305" x2="1120" y2="305" stroke="#2A3542"/>
+<text x="940" y="436" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5B8">0.5</text>
+<text x="748" y="309" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5B8">0.5</text>
+<line x1="1120" y1="196" x2="1120" y2="414" stroke="#2A3542"/>
+<line x1="760" y1="196" x2="1120" y2="196" stroke="#2A3542"/>
+<text x="1120" y="436" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5B8">1.0</text>
+<text x="748" y="200" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5B8">1.0</text>
+<line x1="760" y1="414" x2="1120" y2="196" stroke="#93A5B8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<polyline points="765,411 813,406 849,366 886,387 921,305 955,250 997,223 1026,232 1069,196 1117,196" fill="none" stroke="#22C3E6" stroke-width="2.5"/>
+<circle cx="765" cy="411" r="11.0" fill="#22C3E6" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<circle cx="813" cy="406" r="6.4" fill="#22C3E6" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<circle cx="849" cy="366" r="5.4" fill="#22C3E6" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<circle cx="886" cy="387" r="5.3" fill="#22C3E6" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<circle cx="921" cy="305" r="5.4" fill="#22C3E6" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<circle cx="955" cy="250" r="4.9" fill="#22C3E6" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<circle cx="997" cy="223" r="5.3" fill="#22C3E6" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<circle cx="1026" cy="232" r="5.1" fill="#22C3E6" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<circle cx="1069" cy="196" r="5.4" fill="#22C3E6" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<circle cx="1117" cy="196" r="10.0" fill="#22C3E6" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<polyline points="762,411 815,370 844,366 877,414 927,269 956,269 997,240 1027,196 1067,232 1118,199" fill="none" stroke="#E85D9E" stroke-width="2.5"/>
+<circle cx="762" cy="411" r="11.0" fill="#E85D9E" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<circle cx="815" cy="370" r="5.4" fill="#E85D9E" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<circle cx="844" cy="366" r="5.4" fill="#E85D9E" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<circle cx="877" cy="414" r="4.9" fill="#E85D9E" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<circle cx="927" cy="269" r="5.1" fill="#E85D9E" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<circle cx="956" cy="269" r="4.8" fill="#E85D9E" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<circle cx="997" cy="240" r="5.0" fill="#E85D9E" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<circle cx="1027" cy="196" r="4.6" fill="#E85D9E" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<circle cx="1067" cy="232" r="5.1" fill="#E85D9E" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<circle cx="1118" cy="199" r="10.2" fill="#E85D9E" fill-opacity="0.8" stroke="#101418" stroke-width="1.5"/>
+<rect x="36" y="474" width="1128" height="118" rx="14" fill="#171E26"/>
+<circle cx="72" cy="512" r="8" fill="#22C3E6"/>
+<text x="90" y="518" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#EDF2F7">Logistic regression</text>
+<text x="64" y="552" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#93A5B8">ECE 0.022 · Brier 0.025</text>
+<circle cx="452" cy="512" r="8" fill="#E85D9E"/>
+<text x="470" y="518" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#EDF2F7">Hist. gradient boosting</text>
+<text x="444" y="552" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#93A5B8">ECE 0.018 · Brier 0.027</text>
+<text x="824" y="518" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#A6E22E">Paired inference</text>
+<text x="824" y="546" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14.5" fill="#EDF2F7">ΔAUC (HGB − LR) +0.003 [-0.003, +0.014]</text>
+<text x="824" y="572" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14.5" fill="#EDF2F7">McNemar exact p = 0.6776 (b=10, c=13)</text>
+<text x="52" y="632" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#EDF2F7">Reading: the interval covers 0 — the apparent gap is not statistically distinguishable on this dataset.</text>
+<text x="52" y="660" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#93A5B8">Regenerate: PYTHONPATH=src python3 scripts/plot_results.py</text>
+<text x="1148" y="660" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#22C3E6">atillai.ir</text></svg>
